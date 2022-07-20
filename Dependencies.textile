@@ -1,0 +1,2 @@
+required: mysql connector for java.
+Tested with mysql-connector-java-5.1.48
