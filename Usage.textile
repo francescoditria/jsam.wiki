@@ -1,0 +1,16 @@
+import core.Engine;
+
+String user="root";
+String pwd="******";
+String host="localhost";
+String port="3306";
+String database="foodmart";
+		
+String function="sum";
+String column="store_sales";
+String table="sales_fact_1998";
+String where="";			
+
+Engine db=new Engine();
+db.connect(user,pwd,host,port,database);
+db.exec(function,column,table,where);
